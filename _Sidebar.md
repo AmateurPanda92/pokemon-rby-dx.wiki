@@ -1,3 +1,3 @@
 * [**Home**](./)
 * [**Research**](./Research)
-  * [Palette Limitations](./Research/Palette-Limitations)
+  * [Palette Limitations](./Palette-Limitations)

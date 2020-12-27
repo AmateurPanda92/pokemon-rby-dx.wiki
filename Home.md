@@ -1,1 +1,7 @@
-Welcome to the Pokémon RBY DX wiki! We’ll add to this ad and when there are new aspects of the project that need documenting, including the outcome of research.
+Welcome to the Pokémon RBY DX wiki! We’ll add to this as and when there are new aspects of the project that need documenting, and it’ll eventually become a one-stop shop for information pertaining to the project. It might even be possible in future for any original research to be shared back to the wider ROM hacking community too.
+
+## [Research](./Research)
+
+The outcome of any research work is recorded here for future reference. If any of the research here is new, we can contribute it back to the community in due course as well.
+
+* [**Palette limitations**](./Palette-Limitations)
