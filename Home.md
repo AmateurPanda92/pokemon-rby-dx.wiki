@@ -9,3 +9,7 @@ The outcome of any research work is recorded here for future reference. If any o
 ## [Resources](./Resources)
 
 A variety of useful resources are listed here, which could be anything from external documentation to software tools.
+
+* [**General**](./Resources#general)
+* [**Documentation**](./Resources#documentation)
+* [**Software tools**](./Resources#software-tools)

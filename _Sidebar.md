@@ -1,4 +1,7 @@
 * [**Home**](./)
   * [**Research**](./Research)
-    * [Palette Limitations](./Palette-Limitations)
+    * [Palette limitations](./Palette-Limitations)
   * [**Resources**](./Resources)
+    * [General](./Resources#general)
+    * [Documentation](./Resources#documentation)
+    * [Software tools](./Resources#software-tools)
