@@ -5,3 +5,4 @@
     * [General](./Resources#general)
     * [Documentation](./Resources#documentation)
     * [Software tools](./Resources#software-tools)
+  * [**Specifications**](./Specifications)

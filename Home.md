@@ -2,14 +2,18 @@ Welcome to the Pokémon RBY DX wiki! We’ll add to this as and when there are n
 
 ## [Research](./Research)
 
-The outcome of any research work is recorded here for future reference. If any of the research here is new, we can contribute it back to the community in due course as well.
+The outcome of any research work is recorded here for future reference. If any of the research here is new, we can contribute it back to the community in due course as well:
 
 * [**Palette limitations**](./Palette-Limitations)
 
 ## [Resources](./Resources)
 
-A variety of useful resources are listed here, which could be anything from external documentation to software tools.
+A variety of useful resources are listed here, which could be anything from external documentation to software tools:
 
 * [**General**](./Resources#general)
 * [**Documentation**](./Resources#documentation)
 * [**Software tools**](./Resources#software-tools)
+
+## [Specifications](./Specifications)
+
+A technical reference for any existing hardware or software specifications relevant to the game, as well as for documenting any new data structures, algorithms, etc.
