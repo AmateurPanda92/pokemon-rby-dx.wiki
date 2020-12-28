@@ -6,3 +6,4 @@
     * [Documentation](./Resources#documentation)
     * [Software tools](./Resources#software-tools)
   * [**Specifications**](./Specifications)
+    * [GBC hardware](./GBC-Hardware)
