@@ -1,4 +1,6 @@
 * [**Home**](./)
+  * [**Contributions**](./Contributions)
+    * [Artwork](./Artwork)
   * [**Research**](./Research)
     * [Palette limitations](./Palette-Limitations)
   * [**Resources**](./Resources)
