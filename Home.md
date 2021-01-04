@@ -19,3 +19,4 @@ A variety of useful resources are listed here, which could be anything from exte
 A technical reference for any existing hardware or software specifications relevant to the game, as well as for documenting any new data structures, algorithms, etc.:
 
 * [**GBC hardware**](./GBC-Hardware)
+* [**Pokémon graphics**](./Pokémon-Graphics)
