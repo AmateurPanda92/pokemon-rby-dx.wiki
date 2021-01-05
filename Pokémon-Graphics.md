@@ -45,3 +45,5 @@ The colours in the image pertain to the palette table above’s palette numbers 
 * **Palette 6** &ndash; _blue_.
 * **Palette 7** &ndash; _violet_.
 * **Palette 8** &ndash; _indigo_.
+
+If it turns-out that this set of palette allocations is too limiting, then one thing we could do would be to abandon the different types of playfield (grass, water, cave, etc.) to free-up colours for the Pokémon themselves, but I think that’d be a unique nicety to keep if possible. I think this plan gives a nice balance of lots of different elements, rather than giving the Pokémon graphics _all_ of the love, and instead enhancing the whole experience to further set it apart from the non-deluxue games.
