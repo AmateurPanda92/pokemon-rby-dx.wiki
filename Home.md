@@ -1,4 +1,10 @@
-Welcome to the Pokémon RBY DX wiki! We’ll add to this as and when there are new aspects of the project that need documenting, and it’ll eventually become a one-stop shop for information pertaining to the project. It might even be possible in future for any original research to be shared back to the wider ROM hacking community too.
+Welcome to the Pokémon RBY DX wiki! We’ll add to this as and when there are new aspects of the project that need documenting, and it’ll eventually become a one-stop shop for information pertaining to the project. It might even be possible in future for any original research to be shared back to the wider ROM hacking community too:
+
+## [Assets](Assets)
+
+Any newly-designed graphical assets are documented here for quick reference, as well as a evision history for each.
+
+* [**Pokémon sprites**](Pokémon-Sprites)
 
 ## [Contributions](Contributions)
 

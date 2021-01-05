@@ -1,4 +1,6 @@
 * [**Home**](./)
+  * [**Assets**](Assets)
+    * [Pokémon sprites](Pokémon-Sprites)
   * [**Contributions**](Contributions)
     * [Artwork](Artwork)
   * [**Research**](Research)
